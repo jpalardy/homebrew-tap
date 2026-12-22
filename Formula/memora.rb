@@ -1,8 +1,8 @@
 class Memora < Formula
   desc "Another spaced repetition flashcard app"
   homepage "https://github.com/jpalardy/memora"
-  url "https://github.com/jpalardy/memora/archive/refs/tags/3.5.1.tar.gz"
-  sha256 "38e7d953cf8296550c16fd86d68e183b62f26191484acdd30aba9c6a224baa5c"
+  url "https://github.com/jpalardy/memora/archive/refs/tags/3.6.0.tar.gz"
+  sha256 "b2c7d78759d5753f2f183f9412b87b4b1fa8fe5854826aa053012baa13812eac"
   license "MIT"
 
   depends_on "elm" => :build
